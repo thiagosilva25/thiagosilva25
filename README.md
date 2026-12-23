@@ -49,3 +49,17 @@ Projetos web full-stack desenvolvidos durante estágio no **Colégio Santo Agost
   <img src="https://github-readme-stats.vercel.app/api?username=thiagosilva25&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="Thiago Silva GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagosilva25&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
 </p>
+
+
+---
+
+### 📫 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/thiagorocha-silva/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:thiagorochadasilva2514@gmail.com">
+    <img src="https://img.shields.io/badge/thiagorochadasilva2514%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
