@@ -1,6 +1,6 @@
 # Olá, eu sou o Thiago Rocha da Silva 👋
 
-Estudante de **Sistemas de Informação @ PUC Minas** e **Desenvolvedor Full-Stack**, focado na construção de aplicações web completas, APIs escaláveis e interfaces modernas — do banco de dados ao deploy.
+Estudante de **Sistemas de Informação @ PUC Minas** e **Desenvolvedor Full-Stack**, focado na construção de aplicações web completas, APIs seguras e sistemas orientados a dados — do banco de dados ao deploy em nuvem.
 
 ---
 
@@ -13,7 +13,7 @@ Estudante de **Sistemas de Informação @ PUC Minas** e **Desenvolvedor Full-Sta
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 **Banco de Dados & BaaS**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20PLpgSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
 **Deploy & Cloud**
@@ -23,16 +23,29 @@ Estudante de **Sistemas de Informação @ PUC Minas** e **Desenvolvedor Full-Sta
 
 ---
 
-### 🚀 Projetos em Destaque
+### 💼 Sistemas em Produção *(🔒 Repositórios Privados · Estágio)*
 
-- **[Dr. Raphael Moreira — Odontologia](https://github.com/thiagosilva25/Dr-Raphael-Moreira)**
-  Site institucional desenvolvido com foco em presença digital, clareza de informações e experiência do usuário.
+Projetos web full-stack desenvolvidos durante estágio no **Colégio Santo Agostinho**, com foco em segurança, governança de dados (LGPD) e arquitetura serverless com **JavaScript**, **Cloudflare Pages Functions** e **Supabase / PostgreSQL (PL/pgSQL)**:
+
+- **Sistema de Controle de Portaria e Visitantes** — Controle em tempo real de entradas e saídas em portarias, com `FORCE RLS`, RBAC via triggers no PostgreSQL, trilha de auditoria imutável (integridade SHA-256) e retenção automática de dados.
+- **Sistema de Gestão de Enfermaria Escolar** — Gestão de atendimentos clínicos e estoque de insumos/medicamentos com controle atômico FEFO no banco, alertas de alergias/recorrência, bloqueio por inatividade e logs imutáveis.
+- **Sistema de Gestão de Convivência Escolar** — Gestão de demandas e protocolos de convivência com autenticação OTP, atualização em tempo real (Realtime), políticas restritas de acesso (RLS/CSP) e indicadores anonimizados.
+- **Monitoramento de Evasão Escolar** — Plataforma de acompanhamento pedagógico e intervenções com API serverless (*fail-closed* JWT), views analíticas e exportação anonimizada de dados.
+
+---
+
+### 🚀 Projetos Pessoais
+
+- **[Dr. Raphael Moreira — Odontologia](https://github.com/thiagosilva25/Dr-Raphael-Moreira)** · [Demo ao vivo](https://dr-raphael-moreira.vercel.app/)
+  Site institucional responsivo em HTML, CSS e JavaScript com slider Antes/Depois, galeria interativa, integração com Google Maps/WhatsApp e deploy contínuo na Vercel.
+- **Patrimo360** *(🔒 Privado · Em desenvolvimento)*
+  Gerenciador multiusuário de carteiras de investimentos (Renda Fixa e Variável) projetado com **C# (ASP.NET Core)**, **PostgreSQL** e **React**.
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=thiagosilva25&show_icons=true&theme=github_dark&hide_border=true" alt="Thiago Silva GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=thiagosilva25&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="Thiago Silva GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagosilva25&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
 </p>
