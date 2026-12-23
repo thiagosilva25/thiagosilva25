@@ -1,5 +1,7 @@
 ## Olá, eu sou o Thiago Rocha da Silva
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=58A6FF&vCenter=true&width=540&height=28&lines=Desenvolvedor+Full-Stack;Sistemas+de+Informa%C3%A7%C3%A3o+%40+PUC+Minas;C%23+%2F+.NET+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React;Supabase+%C2%B7+PostgreSQL+%C2%B7+Cloudflare+Pages)
+
 Estudante de **Sistemas de Informação na PUC Minas** e **Desenvolvedor Full-Stack**, focado na construção de aplicações web completas, APIs seguras e sistemas orientados a dados — do banco de dados ao deploy em nuvem.
 
 ---
