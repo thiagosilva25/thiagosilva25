@@ -46,7 +46,7 @@ Projetos web full-stack desenvolvidos durante estágio no **Colégio Santo Agost
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=thiagosilva25&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="Thiago Silva GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=thiagosilva25&show_icons=true&count_private=true&include_all_commits=true&cache_seconds=7200&theme=github_dark&hide_border=true" alt="Thiago Silva GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagosilva25&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
